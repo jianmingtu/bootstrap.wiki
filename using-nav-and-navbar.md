@@ -4,7 +4,7 @@ This navbar component uses all the features available in bootstrap 4, including 
 
 ![image](https://user-images.githubusercontent.com/49298757/67183046-56982900-f395-11e9-83cb-53b15e93f363.png)
 
-![image](https://user-images.githubusercontent.com/49298757/67183046-56982900-f395-11e9-83cb-53b15e93f363.png)
+![image](https://user-images.githubusercontent.com/49298757/67183458-5cdad500-f396-11e9-8592-b45550f0d588.png)
 
 
 
