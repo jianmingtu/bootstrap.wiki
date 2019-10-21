@@ -2,7 +2,7 @@ Every web project needs great navigation. The different types of navigation comp
 
 This navbar component uses all the features available in bootstrap 4, including things like branding, dropdowns, and form elements within the navbar. And also add responsive or collapsible options so that your navigation collapses to a hamburger menu at certain breakpoints. 
 
-![](https://github.com/jianmingtu/bootstrap/issues/2#issue-509770744)
+![image](https://user-images.githubusercontent.com/49298757/67183046-56982900-f395-11e9-83cb-53b15e93f363.png)
 
-https://github.com/jianmingtu/bootstrap/issues/1#issue-509767920
+
 
